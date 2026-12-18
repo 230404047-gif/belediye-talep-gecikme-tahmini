@@ -20,3 +20,4 @@ Bu proje PostgreSQL ve makine ogrenmesi (Random Forest) entegrasyonu ile vatanda
    python api_servisi.py
 
 API baslatildiginda http://127.0.0.1:8000/docs adresinden test edilebilir.
+https://github.com/230404047-gif/belediye-talep-gecikme-tahmini.git
